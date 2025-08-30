@@ -1,0 +1,49 @@
+﻿
+@using NemeShop.Models
+@using Microsoft.AspNetCore.Http
+@inject QuanLyTapHoaContext db
+
+@{
+    // Truy cập session qua Context để tránh lỗi "object reference required"
+    var maKhStr = Context.Session.GetString("MaKh");
+    ViewData["Title"] = "Theo dõi hoá đơn";
+}
+
+<div class="container orders-tracking">
+    <h2>Đơn hàng của tôi</h2>
+    <div id="ordersList">
+        @{
+            if (!string.IsNullOrEmpty(maKhStr) && int.TryParse(maKhStr, out int mk))
+            {
+                var list = db.HoaDons.Where(h => h.MaKh == mk).OrderByDescending(h => h.NgayLap).ToList();
+                foreach (var o in list)
+                {
+                    <div class="order-card mb-2 p-3 border rounded" data-id="@o.MaHd">
+                        <div><strong>Mã: @o.MaHd</strong> - @o.NgayLap.ToString("g")</div>
+                        <div>Thanh toán: @String.Format("{0:N0} ₫", o.ThanhTien)</div>
+
+                        @* HoaDon.TrangThai là int trong model -> so sánh với 1 (hoặc >0) *@
+                        <div>
+                            Trạng thái:
+                            <span class="order-status">
+                                @(o.TrangThai == 1 ? "Đã xác nhận" : "Chưa xác nhận")
+                            </span>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div>Bạn chưa đăng nhập. Vui lòng <a href="/Account/Login">đăng nhập</a> để xem đơn hàng.</div>
+            }
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/lib/microsoft/signalr/dist/browser/signalr.min.js"></script>
+    <script src="~/js/site.app.js"></script>
+    <script>
+        OrdersPage.init({ hubUrl: '/realtime-hub' });
+    </script>
+}

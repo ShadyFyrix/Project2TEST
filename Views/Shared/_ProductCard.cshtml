@@ -1,0 +1,20 @@
+﻿@model NemeShop.Models.SanPham
+
+<div class="product-card" data-id="@Model.MaSp">
+    <div class="card-img">
+        <img loading="lazy" src="@(string.IsNullOrEmpty(Model.HinhAnh) ? "/images/placeholder.png" : Model.HinhAnh)" alt="@Model.TenSp" />
+    </div>
+    <div class="card-body mt-2">
+        <h3 class="product-name fs-6">@Model.TenSp</h3>
+        <p class="product-price fw-bold">@String.Format("{0:N0} ₫", Model.DonGia)</p>
+        <div class="product-meta small text-muted mb-2">
+            <span class="badge bg-light text-dark">@Model.MaLoaiNavigation?.TenLoai</span>
+            <span class="ms-2">@((Model.SoLuong > 0) ? "Còn hàng" : "Hết hàng")</span>
+        </div>
+        <div class="card-actions d-flex gap-2">
+            <a class="btn btn-sm btn-outline-secondary quick-view" data-id="@Model.MaSp">Xem nhanh</a>
+            <a class="btn btn-sm btn-outline" href="/SanPhams/Details/@Model.MaSp">Xem</a>
+            <button class="btn btn-sm btn-primary ms-auto add-to-cart" data-id="@Model.MaSp">Thêm</button>
+        </div>
+    </div>
+</div>

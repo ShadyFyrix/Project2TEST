@@ -1,0 +1,178 @@
+﻿@using Microsoft.EntityFrameworkCore
+@model NemeShop.Models.SanPham
+@inject NemeShop.Models.QuanLyTapHoaContext db
+
+<div class="product-detail container">
+    <div class="detail-grid row">
+        <div class="left col-md-6 text-center">
+            <img id="mainImage" src="@(Model.HinhAnh ?? "/images/placeholder.png")" alt="@Model.TenSp" class="img-fluid rounded" />
+        </div>
+        <div class="right col-md-6">
+            <h1>@Model.TenSp</h1>
+            <p class="price h4 text-danger">@String.Format("{0:N0} ₫", Model.DonGia)</p>
+            <p class="desc">@Model.MoTa</p>
+            <div class="actions d-flex align-items-center gap-2">
+                <input id="qty" type="number" value="1" min="1" class="form-control w-25" />
+                <button id="btnAddToCart" data-id="@Model.MaSp" class="btn btn-primary">Thêm vào giỏ</button>
+            </div>
+
+            <div class="rating-summary mt-3">
+                @{
+                    var avg = db.DanhGiaSanPhams
+                    .Where(d => d.MaSp == Model.MaSp && d.TrangThai == true)
+                    .Select(d => (double?)d.SoSao)
+                    .Average() ?? 0;
+                    var count = db.DanhGiaSanPhams.Count(d => d.MaSp == Model.MaSp && d.TrangThai == true);
+                }
+                <div class="stars">Trung bình: <span class="fw-semibold">@Math.Round(avg, 1)</span> / 5 — (<span class="text-muted">@count</span> đánh giá)</div>
+            </div>
+        </div>
+    </div>
+
+    <hr />
+
+    <section id="reviews" class="reviews">
+        <h3>Đánh giá người dùng</h3>
+
+        <div id="reviewsList">
+            @foreach (var r in db.DanhGiaSanPhams
+                        .Include(d => d.MaKhNavigation)
+                        .Where(d => d.MaSp == Model.MaSp && d.TrangThai == true)
+                        .OrderByDescending(d => d.NgayTao))
+            {
+                <div class="review p-3 mb-2 bg-white rounded shadow-sm">
+                    <div class="review-head d-flex justify-content-between align-items-center">
+                        <div>
+                            <strong>@r.MaKhNavigation?.HoTen</strong>
+                            <div class="small text-muted">@r.NgayTao.ToString("g")</div>
+                        </div>
+
+                        <div class="stars-inline">
+                            @for (int i = 0; i < r.SoSao; i++)
+                            {
+                                <i class="bi bi-star-fill text-warning"></i>
+                            }
+                            @for (int i = r.SoSao; i < 5; i++)
+                            {
+                                <i class="bi bi-star text-muted"></i>
+                            }
+                        </div>
+                    </div>
+
+                    <div class="review-body mt-2">@r.NoiDung</div>
+
+                    @if (r.LaYeuThich)
+                    {
+                        <div class="mt-2"><span class="badge bg-success">Yêu thích</span></div>
+                    }
+                </div>
+            }
+        </div>
+
+        <div class="review-form card mt-4 border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="card-title">Viết đánh giá</h4>
+
+                <form id="frmReview" method="post" action="/DanhGiaSanPhams/CreateForm">
+                    @* CSRF token để ValidateAntiForgeryToken hoạt động *@
+                    @Html.AntiForgeryToken()
+
+                    <input type="hidden" name="MaSp" value="@Model.MaSp" />
+
+                    <div class="form-group mt-2">
+                        <label for="soSao" class="form-label">Đánh giá (sao)</label>
+                        <select id="soSao" name="SoSao" class="form-select w-auto">
+                            <option value="5">5 ⭐</option>
+                            <option value="4">4 ⭐</option>
+                            <option value="3">3 ⭐</option>
+                            <option value="2">2 ⭐</option>
+                            <option value="1">1 ⭐</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group mt-3">
+                        <label class="form-label">Nội dung</label>
+                        <textarea name="NoiDung" class="form-control" rows="3" placeholder="Chia sẻ trải nghiệm của bạn..."></textarea>
+                    </div>
+
+                    <div class="form-check mt-3">
+                        <input class="form-check-input" type="checkbox" value="true" id="laYeuThich" name="LaYeuThich" />
+                        <label class="form-check-label" for="laYeuThich">Tôi thích sản phẩm này</label>
+                    </div>
+
+                    <button class="btn btn-primary mt-3 px-4" type="submit">Gửi đánh giá</button>
+                    <div id="reviewMsg" class="mt-2"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <script src="~/lib/microsoft/signalr/dist/browser/signalr.min.js"></script>
+    <script src="~/js/site.app.js"></script>
+
+    <script>
+        // Khởi tạo ProductDetail (JS trong site.app.js) để xử lý:
+        // - gửi form bằng AJAX nếu ProductDetail.init làm điều đó,
+        // - hoặc để reload reviews khi có sự kiện SignalR.
+        ProductDetail.init({ productId: @Model.MaSp, addReviewUrl: '/DanhGiaSanPhams/CreateForm' });
+
+        // Nếu bạn chưa có chức năng AJAX submit trong site.app.js, đoạn JS dưới đây
+        // sẽ gửi form bằng fetch + FormData, hiển thị kết quả và cập nhật danh sách reviews
+        (function(){
+            const frm = document.getElementById('frmReview');
+            if (!frm) return;
+
+            frm.addEventListener('submit', async function(e){
+                e.preventDefault();
+                const btn = frm.querySelector('button[type="submit"]');
+                const msg = document.getElementById('reviewMsg');
+                msg.innerText = '';
+                btn.disabled = true;
+                btn.innerText = 'Đang gửi...';
+
+                try {
+                    // Lấy token anti-forgery từ form
+                    const fd = new FormData(frm);
+
+                    const res = await fetch(frm.action, {
+                        method: 'POST',
+                        body: fd,
+                        credentials: 'same-origin'
+                    });
+
+                    const json = await res.json();
+                    if (json.success) {
+                        msg.className = 'mt-2 text-success';
+                        msg.innerText = json.message || 'Gửi đánh giá thành công. Đang chờ duyệt.';
+                        frm.reset();
+
+                        // Tải lại danh sách đánh giá (bằng fetch toàn trang nhỏ)
+                        try {
+                            const r = await fetch(window.location.href);
+                            const txt = await r.text();
+                            const tmp = document.createElement('div');
+                            tmp.innerHTML = txt;
+                            const newList = tmp.querySelector('#reviewsList');
+                            if (newList) document.getElementById('reviewsList').innerHTML = newList.innerHTML;
+                        } catch (err) {
+                            // nếu reload fragment thất bại, bỏ qua
+                            console.warn(err);
+                        }
+                    } else {
+                        msg.className = 'mt-2 text-danger';
+                        msg.innerText = json.message || 'Gửi đánh giá thất bại';
+                    }
+                } catch (err) {
+                    console.error(err);
+                    msg.className = 'mt-2 text-danger';
+                    msg.innerText = 'Lỗi khi gửi đánh giá';
+                } finally {
+                    btn.disabled = false;
+                    btn.innerText = 'Gửi đánh giá';
+                }
+            });
+        })();
+    </script>
+}

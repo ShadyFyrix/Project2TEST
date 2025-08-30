@@ -1,0 +1,1584 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\NemeShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\magiamgiumscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\magiamgiumscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\quantriviens\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\quantriviens\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\quantriviens\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\quantriviens\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\quantriviens\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\quantriviens\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\quantriviens\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\quantriviens\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\quantriviens\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\quantriviens\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\magiamgiums\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\magiamgiums\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\magiamgiums\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\magiamgiums\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\magiamgiums\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\magiamgiums\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\magiamgiums\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\magiamgiums\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\magiamgiums\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\magiamgiums\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\loaisanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\loaisanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\loaisanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\loaisanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\loaisanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\loaisanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\loaisanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\loaisanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\loaisanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\loaisanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\khachhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\khachhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\khachhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\khachhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\khachhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\khachhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\hoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\hoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\hoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\hoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\hoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\hoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\hoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\hoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\hoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\hoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\danhgiasanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\danhgiasanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\danhgiasanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\danhgiasanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\danhgiasanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\danhgiasanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\danhgiasanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\danhgiasanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\danhgiasanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\danhgiasanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\chitiethoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\chitiethoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\chitiethoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\chitiethoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\chitiethoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\chitiethoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\chitiethoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\chitiethoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\chitiethoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\chitiethoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\adminhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\adminhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\admin\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\admin\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_body.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_body.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\danhgiasanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\danhgiasanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\chitiethoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\chitiethoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\images\\ban2.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\images\\ban2.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\images\\ban0.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\images\\ban0.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\images\\ban1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\images\\ban1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\images\\ban.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\images\\ban.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\images\\logo.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\images\\logo.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\images\\ban3.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\images\\ban3.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\images\\ban4.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\images\\ban4.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\quanlytaphoacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\quanlytaphoacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\user\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\user\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\css\\app.extra.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\css\\app.extra.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\loaisanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\loaisanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\khachhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\khachhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\chitiethoadonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\chitiethoadonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\quantrivienscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\quantrivienscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_quickviewpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_quickviewpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_productgridpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_productgridpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\controllers\\danhgiasanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:controllers\\danhgiasanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\quantrivien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\quantrivien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\magiamgium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\magiamgium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\loaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\loaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\hoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\hoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\danhgiaupdatetrangthaidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\danhgiaupdatetrangthaidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\models\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:models\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\hubs\\realtimehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:hubs\\realtimehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_banner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_banner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|d:\\downloads\\nemeshop\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AB1AC76-7761-482F-BEA7-702D39A8600F}|NemeShop.csproj|solutionrelative:views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\NemeShop\\Views\\Orders\\Tracking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Orders\\Tracking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\NemeShop\\Views\\Account\\Register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Account\\Register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\NemeShop\\Views\\Account\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Account\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Downloads\\NemeShop\\Views\\Cart\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Cart\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 375,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-26T17:45:48.194Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_Navbar.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Navbar.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Navbar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T08:15:23.307Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SanPhams\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SanPhams\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:53.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SanPhams\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SanPhams\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:50.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SanPhams\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SanPhams\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:47.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SanPhams\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SanPhams\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:44.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanTriViens\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanTriViens\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:39.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SanPhams\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\SanPhams\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SanPhams\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:52:20.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:03:44.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MaGiamGiumsController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\MaGiamGiumsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MaGiamGiumsController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\MaGiamGiumsController.cs",
+              "RelativeToolTip": "Controllers\\MaGiamGiumsController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:47:08.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanTriViens\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanTriViens\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:37.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanTriViens\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanTriViens\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:34.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanTriViens\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanTriViens\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:31.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanTriViens\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\QuanTriViens\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanTriViens\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:28.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\MaGiamGiums\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\MaGiamGiums\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:23.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\MaGiamGiums\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\MaGiamGiums\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:21.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\MaGiamGiums\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\MaGiamGiums\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:18.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\MaGiamGiums\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\MaGiamGiums\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:15.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\MaGiamGiums\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\MaGiamGiums\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\MaGiamGiums\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:11.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\LoaiSanPhams\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\LoaiSanPhams\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:06.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\LoaiSanPhams\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\LoaiSanPhams\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:04.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\LoaiSanPhams\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\LoaiSanPhams\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:55:01.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\LoaiSanPhams\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\LoaiSanPhams\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:59.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\LoaiSanPhams\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\LoaiSanPhams\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\LoaiSanPhams\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:54.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\KhachHangs\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\KhachHangs\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:49.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\KhachHangs\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\KhachHangs\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:44.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\KhachHangs\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\KhachHangs\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:41.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\KhachHangs\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\KhachHangs\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:38.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\KhachHangs\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\KhachHangs\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\KhachHangs\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:35.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\HoaDons\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\HoaDons\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:29.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\HoaDons\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\HoaDons\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:25.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\HoaDons\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\HoaDons\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:22.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\HoaDons\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\HoaDons\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:19.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\HoaDons\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\HoaDons\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\HoaDons\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:16.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\DanhGiaSanPhams\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\DanhGiaSanPhams\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:10.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\DanhGiaSanPhams\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\DanhGiaSanPhams\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:07.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\DanhGiaSanPhams\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\DanhGiaSanPhams\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:54:02.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\DanhGiaSanPhams\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\DanhGiaSanPhams\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:53.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\DanhGiaSanPhams\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\DanhGiaSanPhams\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\DanhGiaSanPhams\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:52.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ChiTietHoaDons\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ChiTietHoaDons\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:42.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ChiTietHoaDons\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ChiTietHoaDons\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:39.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ChiTietHoaDons\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ChiTietHoaDons\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:36.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ChiTietHoaDons\\Delete.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ChiTietHoaDons\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:33.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ChiTietHoaDons\\Create.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\ChiTietHoaDons\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ChiTietHoaDons\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:17.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\AdminHome\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AdminHome\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\AdminHome\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AdminHome\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:10.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Admin\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Admin\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T13:53:04.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_ProductCard.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_ProductCard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ProductCard.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_ProductCard.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ProductCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T10:09:16.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ban3.png",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban3.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\ban3.png",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban3.png",
+              "RelativeToolTip": "wwwroot\\images\\ban3.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-30T09:30:28.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ban2.jpg",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban2.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\images\\ban2.jpg",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban2.jpg",
+              "RelativeToolTip": "wwwroot\\images\\ban2.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-30T09:30:24.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ChiTietHoaDonDto.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\ChiTietHoaDonDto.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietHoaDonDto.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\ChiTietHoaDonDto.cs",
+              "RelativeToolTip": "Models\\ChiTietHoaDonDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:56:47.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DanhGiaSanPhamDto.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\DanhGiaSanPhamDto.cs",
+              "RelativeDocumentMoniker": "Models\\DanhGiaSanPhamDto.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\DanhGiaSanPhamDto.cs",
+              "RelativeToolTip": "Models\\DanhGiaSanPhamDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:56:56.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T19:55:42.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T20:00:10.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Header.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T08:14:20.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_Body.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Body.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Body.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Body.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Body.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T20:14:40.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "logo.png",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\images\\logo.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\logo.png",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\images\\logo.png",
+              "RelativeToolTip": "wwwroot\\images\\logo.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-30T09:30:29.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ban.jpg",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\images\\ban.jpg",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban.jpg",
+              "RelativeToolTip": "wwwroot\\images\\ban.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-30T09:30:32.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ban1.jpg",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban1.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\images\\ban1.jpg",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban1.jpg",
+              "RelativeToolTip": "wwwroot\\images\\ban1.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-30T09:30:33.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ban0.jpg",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban0.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\images\\ban0.jpg",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban0.jpg",
+              "RelativeToolTip": "wwwroot\\images\\ban0.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-30T09:30:35.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ban4.png",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban4.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\ban4.png",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\images\\ban4.png",
+              "RelativeToolTip": "wwwroot\\images\\ban4.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-30T09:30:26.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:03:19.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "SanPhamsController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\SanPhamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SanPhamsController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\SanPhamsController.cs",
+              "RelativeToolTip": "Controllers\\SanPhamsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAE4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:58:41.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Downloads\\NemeShop\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T06:41:14.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:09:35.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\HoaDon.cs",
+              "RelativeDocumentMoniker": "Models\\HoaDon.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\HoaDon.cs",
+              "RelativeToolTip": "Models\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:57:06.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "QuanLyTapHoaContext.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\QuanLyTapHoaContext.cs",
+              "RelativeDocumentMoniker": "Models\\QuanLyTapHoaContext.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\QuanLyTapHoaContext.cs",
+              "RelativeToolTip": "Models\\QuanLyTapHoaContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA9wCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:10:08.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "app.extra.css",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\css\\app.extra.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\app.extra.css",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\css\\app.extra.css",
+              "RelativeToolTip": "wwwroot\\css\\app.extra.css",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-30T08:44:16.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Tracking.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Orders\\Tracking.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Tracking.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Orders\\Tracking.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Tracking.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T08:39:26.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\User\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\SanPhams\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\User\\SanPhams\\Details.cshtml",
+              "RelativeToolTip": "Views\\User\\SanPhams\\Details.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAcwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T08:49:13.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "LoaiSanPhamsController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\LoaiSanPhamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoaiSanPhamsController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\LoaiSanPhamsController.cs",
+              "RelativeToolTip": "Controllers\\LoaiSanPhamsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:47:04.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "KhachHangsController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\KhachHangsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KhachHangsController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\KhachHangsController.cs",
+              "RelativeToolTip": "Controllers\\KhachHangsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:46:59.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ChiTietHoaDonsController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\ChiTietHoaDonsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ChiTietHoaDonsController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\ChiTietHoaDonsController.cs",
+              "RelativeToolTip": "Controllers\\ChiTietHoaDonsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:46:17.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "QuanTriViensController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\QuanTriViensController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuanTriViensController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\QuanTriViensController.cs",
+              "RelativeToolTip": "Controllers\\QuanTriViensController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:47:12.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T08:42:41.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T08:42:24.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T08:38:33.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "_QuickViewPartial.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_QuickViewPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_QuickViewPartial.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_QuickViewPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_QuickViewPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T08:35:56.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "_ProductGridPartial.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_ProductGridPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ProductGridPartial.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_ProductGridPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ProductGridPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T08:33:59.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "DanhGiaSanPhamsController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\DanhGiaSanPhamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DanhGiaSanPhamsController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\DanhGiaSanPhamsController.cs",
+              "RelativeToolTip": "Controllers\\DanhGiaSanPhamsController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAkwGoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:46:04.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:45:53.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Models\\SanPham.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\SanPham.cs",
+              "RelativeToolTip": "Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:57:37.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "QuanTriVien.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\QuanTriVien.cs",
+              "RelativeDocumentMoniker": "Models\\QuanTriVien.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\QuanTriVien.cs",
+              "RelativeToolTip": "Models\\QuanTriVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:57:32.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "SanPhamDto.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\SanPhamDto.cs",
+              "RelativeDocumentMoniker": "Models\\SanPhamDto.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\SanPhamDto.cs",
+              "RelativeToolTip": "Models\\SanPhamDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:55:52.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "Models\\KhachHang.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\KhachHang.cs",
+              "RelativeToolTip": "Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:57:17.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "HoaDonDto.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\HoaDonDto.cs",
+              "RelativeDocumentMoniker": "Models\\HoaDonDto.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\HoaDonDto.cs",
+              "RelativeToolTip": "Models\\HoaDonDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:55:22.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "DanhGiaUpdateTrangThaiDto.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\DanhGiaUpdateTrangThaiDto.cs",
+              "RelativeDocumentMoniker": "Models\\DanhGiaUpdateTrangThaiDto.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\DanhGiaUpdateTrangThaiDto.cs",
+              "RelativeToolTip": "Models\\DanhGiaUpdateTrangThaiDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:57:00.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "LoaiSanPham.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\LoaiSanPham.cs",
+              "RelativeDocumentMoniker": "Models\\LoaiSanPham.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\LoaiSanPham.cs",
+              "RelativeToolTip": "Models\\LoaiSanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:57:22.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "MaGiamGium.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\MaGiamGium.cs",
+              "RelativeDocumentMoniker": "Models\\MaGiamGium.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\MaGiamGium.cs",
+              "RelativeToolTip": "Models\\MaGiamGium.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:57:26.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "ChiTietHoaDon.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Models\\ChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietHoaDon.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Models\\ChiTietHoaDon.cs",
+              "RelativeToolTip": "Models\\ChiTietHoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T07:56:01.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "RealtimeHub.cs",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Hubs\\RealtimeHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\RealtimeHub.cs",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Hubs\\RealtimeHub.cs",
+              "RelativeToolTip": "Hubs\\RealtimeHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:01:29.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "D:\\Downloads\\NemeShop\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAgwIkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-26T20:03:38.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T19:56:24.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T19:57:27.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "_Banner.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Banner.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Banner.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Banner.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Banner.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T06:34:52.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "D:\\Downloads\\NemeShop\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T19:52:11.021Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

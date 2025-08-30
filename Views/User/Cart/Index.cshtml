@@ -1,0 +1,38 @@
+﻿@{
+    ViewData["Title"] = "Giỏ hàng";
+}
+<div class="cart container">
+    <h2>Giỏ hàng</h2>
+    <div id="cartContents" class="mb-3"></div>
+
+    <div class="checkout card p-3">
+        <h3>Thanh toán</h3>
+        <label>Voucher</label>
+        <input id="voucherInput" class="form-control mb-2" />
+        <button id="applyVoucher" class="btn btn-secondary mb-2">Áp dụng</button>
+        <div id="voucherResult" class="mt-2 mb-2"></div>
+
+        <h4>Tổng tiền: <span id="totalLabel">0 ₫</span></h4>
+
+        <div class="form-group">
+            <label>Địa chỉ giao</label>
+            <input id="addr" class="form-control" />
+        </div>
+        <div class="form-group">
+            <label>SĐT giao</label>
+            <input id="phone" class="form-control" />
+        </div>
+        <button id="btnCheckout" class="btn btn-primary mt-2">Thanh toán</button>
+        <div id="checkoutMsg" class="mt-2"></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/site.app.js"></script>
+    <script>
+        CartPage.init({
+            createOrderUrl: '/HoaDons/CreateAjax',
+            calcVoucherUrl: '/HoaDons/TinhVoucher'
+        });
+    </script>
+}
